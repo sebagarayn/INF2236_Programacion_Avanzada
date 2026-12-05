@@ -1,0 +1,7 @@
+rutDueno,nombreMascota,servicio,fechaServicio,horaServicio,descripcion,precio,estado,esUrgencia,nivelUrgencia,motivoUrgencia,requiereInmediata
+19000000-7,Mica,Baño,28-09-2025,12:00,Hay que bañarla,10000,Realizado,false,,,
+20911143-8,Ahri,Paseo,28-09-1988,12:00,Si,4500,Pendiente,false,,,
+20911143-8,Mia,Limpieza,28-09-2025,12:00,Si,10000,Pendiente,false,,,
+20911143-8,Mia,Limpieza,28-09-2025,20:14,Limpieza,8800,Pendiente,true,5,Es necesario,true
+20911143-8,Mico,Vacuna,28-09-2025,12:00,Si,20000,Pendiente,false,,,
+20911143-8,Mico,Limpieza,28-09-2025,20:12,Hay que limpiarlo,8800,Pendiente,true,5,Es necesario,true
